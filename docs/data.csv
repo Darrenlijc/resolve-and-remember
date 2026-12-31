@@ -1,0 +1,15 @@
+﻿指标,Metric,数值,Value
+统计时间,Period,2026-10-06 至 2026-12-30，86 天,"6 Oct to 30 Dec 2026, 86 days"
+被批过的稿子,Drafts with comments,91 份,91
+批注总数,Comments,"4,649 条","4,649"
+只写了「删除」两个字的批注,"Comments that said only ""delete"" (删除)",398 条,398
+只要求删东西的批注（含「删除这一页」74 条、「删了」36 条）,Comments that only asked to remove something,518 条,518
+平均一条批注的长度,Average comment length,约 17 个字,about 17 characters
+改一份稿子的时间，够 AI 再写几份初稿（中位数）,First drafts AI could write while I revised one (median),11 份,11
+同上，最久的一份,"Same, longest case",38 份,38
+12 月随机抽 120 条，前两个月已经说过的,"Of 120 random December comments, already said in the two months before",54 条,54
+页脚小字被删的次数,Times I removed the small print in the footer,160 多次,160+
+要 AI 重做,Needs AI to redo it,56%,56%
+自己动手就能改,I could have fixed it by hand,35%,35%
+想定个规则,Trying to set a rule,5%,5%
+讨论判断对不对,Is this judgement right?,4%,4%
