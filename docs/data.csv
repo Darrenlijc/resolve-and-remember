@@ -4,7 +4,7 @@
 批注总数,Comments,"4,649 条","4,649"
 只写了「删除」两个字的批注,"Comments that said only ""delete"" (删除)",398 条,398
 只要求删东西的批注（含「删除这一页」74 条、「删了」36 条）,Comments that only asked to remove something,518 条,518
-平均一条批注的长度,Average comment length,约 17 个字,about 17 characters
+一条批注的长度（中位数）,Comment length (median),17 个字,17 characters
 改一份稿子的时间，够 AI 再写几份初稿（中位数）,First drafts AI could write while I revised one (median),11 份,11
 同上，最久的一份,"Same, longest case",38 份,38
 12 月随机抽 120 条，前两个月已经说过的,"Of 120 random December comments, already said in the two months before",54 条,54
