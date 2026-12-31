@@ -15,6 +15,8 @@
 
 顺手玩一下：[你和 AI 的年度单曲是哪一首](https://darrenlijc.github.io/resolve-and-remember/)
 
+也可以先试试[《删不掉的页脚》](https://darrenlijc.github.io/resolve-and-remember/delete.html)，看看你要跟 AI 说几遍它才记得住。数字和统计方法都在[数据页](https://darrenlijc.github.io/resolve-and-remember/data.html)，可以下载和引用。
+
 完整的故事：[《AI 负责写，我负责删》](https://dlpairmode.substack.com/p/next-office-remembers-comments)
 
 ## 安装
@@ -44,6 +46,8 @@ Office software has a button that resolves a comment and hides it. That works wh
 This skill logs what was there, what you said and what it became. The second time you say the same thing, it fixes it and asks: just here, everywhere in this draft, or always? "Always" becomes a rule with a source and a scope, checked before the next draft reaches you. Rules unused for 60 days expire.
 
 I wrote it after leaving 4,649 comments on AI drafts in 86 days. 398 of them were one word: delete. [Make your own most-played card](https://darrenlijc.github.io/resolve-and-remember/), or [read the essay](https://pairmode.substack.com/p/next-office-remembers-comments).
+
+Try [the footer that won't go away](https://darrenlijc.github.io/resolve-and-remember/delete.html#en), a one-minute game, or see [the numbers and how I counted](https://darrenlijc.github.io/resolve-and-remember/data-en.html).
 
 It needs Python 3, uses only the standard library and never touches the network. Matching is by wording, so it will miss paraphrases unless the model catches them. It is new and lightly tested.
 
